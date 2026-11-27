@@ -11,7 +11,7 @@ I'm a Computer Science student specializing in AI & ML, interested in building i
 - 🌱 I'm currently learning **Currently exploring intelligent systems, machine learning fundamentals, and hands-on development.**
 - 👯 I'm looking to collaborate on **Open source projects**
 - 📫 How to reach me: **rijivarghese1@gmail.com**
-- ⚡ Fun fact: **I love coffee and coding!**
+- ⚡ Fun fact: **I love tea and coding!**
 
 ## Connect with me
 
@@ -29,4 +29,4 @@ I'm a Computer Science student specializing in AI & ML, interested in building i
 
 ---
 
-*Generated with [MarkdownTools](https://markdowntools.io)*
+
